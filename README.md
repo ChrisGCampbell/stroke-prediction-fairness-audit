@@ -43,3 +43,7 @@ python audit.py data/healthcare-dataset-stroke-data.csv
 ```
 
 The command writes [results/holdout.csv](results/holdout.csv). To explore the results interactively, open [fairness-audit.ipynb](fairness-audit.ipynb) in Jupyter with the same Python environment. The [research notes](research-notes.md) trace the original course question to the decisions in this audit.
+
+## Further Reading
+
+Cathy O’Neil’s *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy* (Crown, 2016) asks readers to consider who bears the cost of a model’s errors. That question motivates a closer look at the audit’s 80% overall sensitivity. The model detected 40 of 45 recorded stroke cases among people aged 40 and older and missed all five among those under 40. With only five younger cases in the test set, that result warrants further study. [Publisher’s book page](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/)
