@@ -1,0 +1,11 @@
+data/
+*.csv
+!results/holdout.csv
+*.pdf
+*.zip
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

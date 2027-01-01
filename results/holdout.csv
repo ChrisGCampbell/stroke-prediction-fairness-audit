@@ -1,0 +1,11 @@
+model,group,records,true_positive,false_negative,false_positive,true_negative,accuracy,sensitivity,false_positive_rate
+always_negative,overall,1022,0,50,0,972,0.951076,0.000000,0.000000
+always_negative,age_under_40,452,0,5,0,447,0.988938,0.000000,0.000000
+always_negative,age_40_plus,570,0,45,0,525,0.921053,0.000000,0.000000
+always_negative,gender_female,599,0,29,0,570,0.951586,0.000000,0.000000
+always_negative,gender_male,423,0,21,0,402,0.950355,0.000000,0.000000
+weighted_logistic,overall,1022,40,10,250,722,0.745597,0.800000,0.257202
+weighted_logistic,age_under_40,452,0,5,0,447,0.988938,0.000000,0.000000
+weighted_logistic,age_40_plus,570,40,5,250,275,0.552632,0.888889,0.476190
+weighted_logistic,gender_female,599,24,5,144,426,0.751252,0.827586,0.252632
+weighted_logistic,gender_male,423,16,5,106,296,0.737589,0.761905,0.263682
